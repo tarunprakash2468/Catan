@@ -1,0 +1,9 @@
+node_modules
+apps/*/dist
+packages/*/dist
+data
+playwright-report
+test-results
+coverage
+*.log
+.DS_Store

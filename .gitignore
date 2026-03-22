@@ -1,0 +1,10 @@
+node_modules
+dist
+.vite
+playwright-report
+test-results
+coverage
+*.log
+.DS_Store
+data
+
